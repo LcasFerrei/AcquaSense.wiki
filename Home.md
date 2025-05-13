@@ -107,16 +107,16 @@ Sobrecarga de requisições | Alto | Otimização do backend e escalabilidade ho
 <p><strong>Jardiana Galvão</strong> – Gerente de Projeto e Analista de Requisitos</p>
 </li>
 <li>
-<p><strong>Saul Santos</strong> – Desenvolvedor Backend</p>
+<p><strong>Saul Santos</strong> – Desenvolvedor Backend e Especialista em Integração de Sistemas</p>
 </li>
 <li>
-<p><strong>Lucas Ferreira</strong> – Desenvovledor FronEnd e Analista de Tester</p>
+<p><strong>Lucas Ferreira</strong> – Desenvovledor Fronend e Analista de Testes</p>
 </li>
 <li>
-<p><strong>Anna Maria</strong> – UX/UI</p>
+<p><strong>Anna Maria</strong> – Designer UX/UI e Pesquisadora de Experiência do Usuário</p>
 </li>
 <li>
-<p><strong>Leone Fernandes</strong> – UX/UI</p>
+<p><strong>Leone Fernandes</strong> – Designer UX/UI e Facilitador de Testes de Usabilidade</p>
 </li>
 </ul>
 <hr>
