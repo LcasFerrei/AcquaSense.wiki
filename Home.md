@@ -109,6 +109,12 @@ Sobrecarga de requisições | Alto | Otimização do backend e escalabilidade ho
 <li>
 <p>[Demais integrantes do grupo, se aplicável]</p>
 </li>
+<li>
+<p>[Demais integrantes do grupo, se aplicável]</p>
+</li>
+<li>
+<p>[Demais integrantes do grupo, se aplicável]</p>
+</li>
 </ul>
 <hr>
 <h2>🔗 Recursos</h2>
@@ -120,7 +126,6 @@ Sobrecarga de requisições | Alto | Otimização do backend e escalabilidade ho
 <p><a href="https://www.hivemq.com/blog/how-to-get-started-with-mqtt">Documentação do MQTT</a></p>
 </li>
 <li>
-<p><a 
 </li>
 </ul>
 <hr>
