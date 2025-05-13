@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Claro! Aqui está um exemplo de estrutura de <strong>wiki para o projeto AcquaSense</strong>, que pode ser usado em plataformas como GitHub, Notion, Confluence ou similares:</p>
+<!--StartFragment--><html><head></head><body><p>
 <hr>
 <h1>🌊 Welcome to the AcquaSense Wiki!</h1>
 <h2>📘 Visão Geral</h2>
