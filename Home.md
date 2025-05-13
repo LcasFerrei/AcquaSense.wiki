@@ -114,15 +114,14 @@ Sobrecarga de requisições | Alto | Otimização do backend e escalabilidade ho
 <h2>🔗 Recursos</h2>
 <ul>
 <li>
-<p><a href="https://github.com/">Repositório GitHub (se houver)</a></p>
+<p><a href="https://github.com//LcasFerrei/AcquaSense">Repositório GitHub (se houver)</a></p>
 </li>
 <li>
 <p><a href="https://mqtt.org/">Documentação do MQTT</a></p>
 </li>
 <li>
-<p><a href="https://www.gov.br/governodigital/pt-br/vlibras">VLibras (se integrado ao projeto)</a></p>
+<p><a 
 </li>
 </ul>
 <hr>
-<p>Se quiser, posso adaptar para um template markdown para GitHub ou estruturar isso para Notion com links internos. Deseja isso?</p></body></html><!--EndFragment-->
 </body>
