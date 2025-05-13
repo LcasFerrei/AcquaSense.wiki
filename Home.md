@@ -114,10 +114,10 @@ Sobrecarga de requisições | Alto | Otimização do backend e escalabilidade ho
 <h2>🔗 Recursos</h2>
 <ul>
 <li>
-<p><a href="https://github.com//LcasFerrei/AcquaSense">Repositório GitHub (se houver)</a></p>
+<p><a href="https://github.com//LcasFerrei/AcquaSense">Repositório GitHub </a></p>
 </li>
 <li>
-<p><a href="https://mqtt.org/">Documentação do MQTT</a></p>
+<p><a href="https://www.hivemq.com/blog/how-to-get-started-with-mqtt">Documentação do MQTT</a></p>
 </li>
 <li>
 <p><a 
