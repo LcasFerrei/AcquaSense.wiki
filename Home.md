@@ -4,7 +4,7 @@
 <hr>
 <h1>🌊 Welcome to the AcquaSense Wiki!</h1>
 <h2>📘 Visão Geral</h2>
-<p><strong>AcquaSense</strong> é uma solução inteligente de monitoramento de consumo de água baseada em IoT, projetada para promover o uso consciente e sustentável desse recurso. Com sensores conectados via protocolo MQTT, um back-end robusto em Django e uma interface amigável em React, a plataforma oferece visualização em tempo real, histórico de uso e alertas para vazamentos ou picos de consumo.</p>
+<p><strong>AcquaSense</strong> é uma solução inteligente de monitoramento de consumo de água baseada em IoT, projetada para promover o uso consciente e sustentável desse recurso. Com sensores conectados via protocolo MQTT, um back-end em Django e uma interface amigável em React, a plataforma oferece visualização em tempo real, histórico de uso e alertas picos de consumo.</p>
 <hr>
 <h2>🔧 Arquitetura do Sistema</h2>
 <p><strong>Componentes principais:</strong></p>
